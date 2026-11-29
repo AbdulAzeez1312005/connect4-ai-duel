@@ -2,6 +2,31 @@
 
 A responsive Connect Four web game built with React and Tailwind CSS, served by Flask. Play against the AI at three difficulty levels, or play locally with a friend in Player vs. Player mode.
 
+## Demo
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="demo/connet4-demo-interface.jpg" width="100%" /><br>
+      <sub><b>Game interface</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="demo/connect4-winner-highlighted.jpg" width="100%" /><br>
+      <sub><b>Winning four highlighted</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="demo/connect-4-player-vs-player.jpg" width="100%" /><br>
+      <sub><b>Player vs. Player mode</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="demo/connect4-dataset.jpg" width="100%" /><br>
+      <sub><b>Training dataset</b></sub>
+    </td>
+  </tr>
+</table>
+
 ## Project architecture
 
 ```mermaid
